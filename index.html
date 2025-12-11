@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inventario - Yacimiento Eras del Alcázar | Úbeda</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f9f7f4, #e8f4f8);
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      padding: 30px 20px;
+      background: #1a3c5a;
+      color: white;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    section {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #1a3c5a;
+      border-bottom: 3px solid #ffcc00;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+    }
+
+    h3 {
+      color: #2c5c7c;
+      margin: 18px 0 10px;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    .photo {
+      width: 100%;
+      max-width: 600px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 10px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    ul {
+      list-style: none;
+      margin-left: 10px;
+    }
+    ul li::before {
+      content: "• ";
+      color: #ffcc00;
+      font-weight: bold;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f5f9fc;
+      padding: 18px;
+      border-radius: 10px;
+      border-left: 5px solid #1a3c5a;
+    }
+
+    .chart-container {
+      margin: 25px 0;
+    }
+    .chart-bar {
+      height: 40px;
+      background: #1a3c5a;
+      border-radius: 8px;
+      position: relative;
+      margin: 15px 0;
+      overflow: hidden;
+    }
+    .chart-label {
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #2c5c7c;
+    }
+    .chart-title {
+      font-size: 1.2rem;
+      color: #1a3c5a;
+      margin: 20px 0 10px;
+    }
+
+    .legend {
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+      font-size: 0.9rem;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>INVENTARIO DE EVALUACIÓN DE RECURSOS</h1>
+      <p>Yacimiento Arqueológico “Eras del Alcázar” • Úbeda, Jaén • Salida de Campo 2025</p>
+    </header>
+
+    <section>
+      <h2>1. Datos del Recurso</h2>
+      <img src="ubeda-yacimiento.jpg" alt="Yacimiento Eras del Alcázar" class="photo" />
+
+      <div class="grid">
+        <div class="card">
+          <h3>Ubicación</h3>
+          <p><strong>Coordenadas UTM:</strong> 38.006382 | -3.365902</p>
+          <p><strong>Municipio:</strong> Úbeda (Jaén)</p>
+        </div>
+        <div class="card">
+          <h3>Datos clave</h3>
+          <p><strong>Tipo:</strong> Yacimiento arqueológico</p>
+          <p><strong>Datación:</strong> Neolítico a época andalusí (~6.000 años)</p>
+          <p><strong>Finalidad:</strong> Conservación y divulgación histórica</p>
+        </div>
+      </div>
+
+      <h3>Características</h3>
+      <ul>
+        <li><strong>Geolocalización en Google Maps:</strong> Sí</li>
+        <li><strong>Atractivo turístico:</strong> Sí</li>
+        <li><strong>Accesibilidad:</strong> Bueno</li>
+        <li><strong>Precio:</strong> Acceso gratuito / Económico</li>
+        <li><strong>Visitas guiadas:</strong> Sí</li>
+        <li><strong>Actividades complementarias:</strong> Rutas temáticas, talleres educativos, conexión con el Museo Arqueológico.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Valoración del Recurso</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Estado actual</h3>
+          <p>Regular – Sensación de abandono</p>
+        </div>
+        <div class="card">
+          <h3>Importancia local</h3>
+          <p>4 sobre 5 ⭐⭐⭐⭐☆</p>
+        </div>
+        <div class="card">
+          <h3>Paneles informativos</h3>
+          <p>Sí, pero claridad: <strong>Regular</strong></p>
+        </div>
+      </div>
+
+      <h3>Relación con otros recursos</h3>
+      <p>Se integra con el casco histórico Patrimonio de la Humanidad, aunque su conexión no se aprovecha plenamente.</p>
+
+      <h3>Observaciones generales</h3>
+      <p>A pesar de su alto valor histórico, el yacimiento transmite una sensación de descuido. La limpieza, señalización y difusión son insuficientes. Las encuestas indican que muchos residentes desconocen su existencia o consideran que necesita más atención.</p>
+    </section>
+
+    <section>
+      <h2 class="chart-title">📊 Resultados de Encuestas (n = 17)</h2>
+
+      <div class="chart-container">
+        <div class="chart-label">¿Conoce el yacimiento?</div>
+        <div style="background:#4CAF50; width:59%" class="chart-bar"></div>
+        <div class="legend">Sí: 59% (10 personas)</div>
+        <div style="background:#FF5722; width:41%" class="chart-bar"></div>
+        <div class="legend">No: 41% (7 personas)</div>
+      </div>
+
+      <div class="chart-container">
+        <div class="chart-label">Percepción del estado del recurso</div>
+        <div style="background:#2196F3; width:18%" class="chart-bar"></div>
+        <div class="legend">Bien conservado: 18%</div>
+        <div style="background:#FFC107; width:35%" class="chart-bar"></div>
+        <div class="legend">Regular: 35%</div>
+        <div style="background:#F44336; width:47%" class="chart-bar"></div>
+        <div class="legend">Descuidado/Abandonado: 47%</div>
+      </div>
+
+      <div class="chart-container">
+        <div class="chart-label">Claridad de los paneles informativos</div>
+        <div style="background:#2196F3; width:12%" class="chart-bar"></div>
+        <div class="legend">Excelente: 12%</div>
+        <div style="background:#FFC107; width:18%" class="chart-bar"></div>
+        <div class="legend">Bueno: 18%</div>
+        <div style="background:#FF9800; width:41%" class="chart-bar"></div>
+        <div class="legend">Regular: 41%</div>
+        <div style="background:#F44336; width:29%" class="chart-bar"></div>
+        <div class="legend">Malo: 29%</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Inventario del Plan PEPCH</h2>
+      <h3>Datos Generales</h3>
+      <ul>
+        <li><strong>Nombre:</strong> Plan Especial de Protección del Centro Histórico de Úbeda (PEPCH)</li>
+        <li><strong>Fecha:</strong> Aprobado definitivamente el 23 de febrero de 2023</li>
+        <li><strong>Descripción:</strong> Instrumento urbanístico para proteger el patrimonio histórico, cultural y arqueológico de Úbeda.</li>
+        <li><strong>Fuente:</strong> <a href="https://www.ubeda.es" target="_blank">Ayuntamiento de Úbeda</a></li>
+        <li><strong>Alcance:</strong> Casco antiguo, incluyendo monumentos, murallas y yacimientos.</li>
+        <li><strong>Responsable:</strong> Ayuntamiento de Úbeda</li>
+      </ul>
+
+      <h3>Valoración del Plan</h3>
+      <div class="grid">
+        <div class="card">
+          <h3>Estado del plan</h3>
+          <p>Actualizado</p>
+        </div>
+        <div class="card">
+          <h3>Importancia local</h3>
+          <p>4.5 sobre 5 ⭐⭐⭐⭐½</p>
+        </div>
+        <div class="card">
+          <h3>Valoración del plan</h3>
+          <p>3.8 sobre 5 ⭐⭐⭐★</p>
+        </div>
+        <div class="card">
+          <h3>Cumplimiento estimado</h3>
+          <p>Medio (50–75%)</p>
+        </div>
+      </div>
+
+      <h3>Aspectos considerados por el plan</h3>
+      <p>✅ Paisaje ✅ Historia ✅ Arqueología ✅ Cultura ✅ Turismo ✅ Participación ciudadana ✅ Sostenibilidad ✅ ODS ✅ Limpieza urbana ✅ Ciudad Patrimonio UNESCO</p>
+
+      <h3>Observaciones (5–10 líneas)</h3>
+      <p>Aunque el PEPCH está actualizado y contempla múltiples dimensiones del desarrollo sostenible, su implementación parece desigual. Existe una brecha entre lo planeado y lo ejecutado, especialmente en cuanto a participación real de la ciudadanía y mantenimiento continuo del patrimonio. El casco histórico es muy valorado estéticamente, pero se percibe que no se explota todo su potencial cultural. La mayoría reconoce el plan, pero solo unos pocos conocen su contenido. Se recomienda mejorar la comunicación, reforzar la promoción del patrimonio arqueológico y vincular el plan con actividades escolares y comunitarias.</p>
+    </section>
+
+    <footer>
+      Trabajo académico • Geografía • Curso 2025-2026 • Salida de campo a Úbeda
+    </footer>
+
+  </div>
+</body>
+</html>
+
